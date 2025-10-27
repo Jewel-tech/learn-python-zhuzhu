@@ -1,0 +1,17 @@
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.ruff]
+line-length = 88
+# 开启基础规则：E/F(语法/风格), I(导入), UP(升级语法), PYI(类型存根), SIM(简化)
+select = ["E", "F", "I", "UP", "SIM"]
+# 忽略某些常见无伤提示（后续可逐步收紧）
+ignore = ["E203", "E266"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
