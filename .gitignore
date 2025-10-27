@@ -21,3 +21,8 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+# Web or HTML resource folders accidentally saved
+*_files/
+*.html
+*.htm
